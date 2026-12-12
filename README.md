@@ -1,8 +1,49 @@
-# Hi, I’m Densher Chingware 👋
+# Hi there, I'm Densher Chingware 👋
 
-I’m studying business analytics and building web and mobile applications. I’m interested in how everyday records can answer practical questions, from where a delivery stalled to how much a shop earned after expenses.
+## About Me
 
-## Private projects
+I'm a Laravel developer and MBA student in Business Analytics. I build web and mobile apps for small businesses. With RideDrop, I help customers track deliveries. With ShopView, I help shop owners see what they earned after expenses.
+
+# Tech Stack
+
+## Languages
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+## Web
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-DB2777?style=for-the-badge&logo=livewire&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-F59E0B?style=for-the-badge&logo=filament&logoColor=black) ![Blade](https://img.shields.io/badge/Blade-A52338?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+
+## Mobile
+
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![Android](https://img.shields.io/badge/Android-147D49?style=for-the-badge&logo=android&logoColor=white)
+
+## Backend and APIs
+
+![REST APIs](https://img.shields.io/badge/REST%20APIs-111827?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge) ![Google Maps](https://img.shields.io/badge/Google%20Maps-3573D5?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+## Databases and Storage
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+## Developer Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Composer](https://img.shields.io/badge/Composer-725637?style=for-the-badge&logo=composer&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+# Learning Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-275976?style=for-the-badge&logo=databricks&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Business Analytics](https://img.shields.io/badge/Business%20Analytics-6D42A3?style=for-the-badge)
+
+# 📊 GitHub Stats
+
+![Densher's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=denshernchingware&theme=radical)
+
+![GitHub streak](https://streak-stats.demolab.com?user=denshernchingware&theme=radical&hide_border=true)
+
+![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=denshernchingware&theme=radical)
+
+<details>
+<summary><strong>🔒 Private projects and public showcases</strong></summary>
 
 🔒 Each link opens a public project overview. The source code stays private.
 
@@ -19,3 +60,11 @@ I’m studying business analytics and building web and mobile applications. I’
 | 🔒 DM Technologies website | Web design for a technology services business. | CSS |
 | 🔒 Business website | A company website for prospective customers. | CSS |
 | 🔒 [Construction website](https://github.com/denshernchingware/construction-web-showcase) | A construction company landing page and corporate website. | CSS |
+
+</details>
+
+## Get in Touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/densher-chingware-8b29302a4/) [![DM Technologies](https://img.shields.io/badge/DM%20Technologies-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dmtechnologies.co.zw/)
+
+If you're working on delivery, retail or business automation, I'd love to hear what you're building.
