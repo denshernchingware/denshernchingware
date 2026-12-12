@@ -36,9 +36,10 @@ My interests lie at the intersection of software development, business analytics
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-275976?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-245580?style=for-the-badge)
 
-# Learning Stack
+# Currently Learning
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-275976?style=for-the-badge&logo=databricks&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Business Analytics](https://img.shields.io/badge/Business%20Analytics-6D42A3?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-245580?style=for-the-badge) ![Advanced SQL](https://img.shields.io/badge/Advanced%20SQL-275976?style=for-the-badge)  
+![Python for Data Analysis](https://img.shields.io/badge/Python%20for%20Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6842A3?style=for-the-badge&logo=scikitlearn&logoColor=white) ![AI Automation](https://img.shields.io/badge/AI%20Automation-10786B?style=for-the-badge&logo=n8n&logoColor=white)
 
 # 📊 GitHub Stats
 
