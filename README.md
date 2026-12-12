@@ -16,11 +16,11 @@ I'm a Laravel developer and MBA student in Business Analytics. I build web and m
 
 ## Mobile
 
-![REST API Integration](https://img.shields.io/badge/REST%20API%20Integration-111827?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ## Backend and APIs
 
-![REST APIs](https://img.shields.io/badge/REST%20APIs-111827?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge) ![Google Maps](https://img.shields.io/badge/Google%20Maps-3573D5?style=for-the-badge&logo=googlemaps&logoColor=white)
+![REST API Integration](https://img.shields.io/badge/REST%20API%20Integration-111827?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge) ![Google Maps](https://img.shields.io/badge/Google%20Maps-3573D5?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 ## Databases and Storage
 
