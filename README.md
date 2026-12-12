@@ -16,7 +16,7 @@ I'm a Laravel developer and MBA student in Business Analytics. I build web and m
 
 ## Mobile
 
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![Android](https://img.shields.io/badge/Android-147D49?style=for-the-badge&logo=android&logoColor=white)
+![REST API Integration](https://img.shields.io/badge/REST%20API%20Integration-111827?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
 ## Backend and APIs
 
@@ -28,7 +28,11 @@ I'm a Laravel developer and MBA student in Business Analytics. I build web and m
 
 ## Developer Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Composer](https://img.shields.io/badge/Composer-725637?style=for-the-badge&logo=composer&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![cPanel](https://img.shields.io/badge/cPanel-E45117?style=for-the-badge&logo=cpanel&logoColor=white)
+
+## Analytical Tools
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-275976?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-245580?style=for-the-badge)
 
 # Learning Stack
 
