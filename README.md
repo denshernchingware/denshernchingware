@@ -2,7 +2,9 @@
 
 ## About Me
 
-I'm a Laravel developer and MBA student in Business Analytics. I build web and mobile apps for small businesses. With RideDrop, I help customers track deliveries. With ShopView, I help shop owners see what they earned after expenses.
+I'm an MBA student specializing in Business Analytics, passionate about integrating technology with business knowledge to solve real-world problems. With a background in Business Administration and experience in software development, I build solutions that automate business processes, improve operational efficiency, and support data-driven decision-making.
+
+My interests lie at the intersection of software development, business analytics, artificial intelligence, and entrepreneurship.
 
 # Tech Stack
 
