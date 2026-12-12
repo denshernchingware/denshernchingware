@@ -16,6 +16,6 @@ I’m studying business analytics and building web and mobile applications. I’
 | 🔒 [Shop audit](https://github.com/denshernchingware/shop-audit-showcase) | A web project for reviewing shop records. | Blade |
 | 🔒 [Campus website](https://github.com/denshernchingware/campus-web-showcase) | An education website for a campus audience. | HTML |
 | 🔒 [Personal portfolio](https://github.com/denshernchingware/personal-portfolio-showcase) | A portfolio website built with Blade templates. | Blade |
-| 🔒 [DM Technologies website](https://github.com/denshernchingware/dm-technologies-showcase) | Web design for a technology services business. | CSS |
-| 🔒 [Business website](https://github.com/denshernchingware/business-website-showcase) | A company website for prospective customers. | CSS |
+| 🔒 DM Technologies website | Web design for a technology services business. | CSS |
+| 🔒 Business website | A company website for prospective customers. | CSS |
 | 🔒 [Construction website](https://github.com/denshernchingware/construction-web-showcase) | A construction company landing page and corporate website. | CSS |
